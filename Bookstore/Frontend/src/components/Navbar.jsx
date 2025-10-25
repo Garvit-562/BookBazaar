@@ -1,6 +1,8 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { useDarkMode } from '../contexts/DarkModeContext';
 import { useAuth } from "../contexts/AuthProvider";
+import { useCart } from '../contexts/CartProvider';
 import Login from './Login';
 import Logout from './Logout';
 
