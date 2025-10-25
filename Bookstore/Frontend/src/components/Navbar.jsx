@@ -8,6 +8,7 @@ import Logout from './Logout';
 
 function Navbar() {
   const { authUser, setAuthUser } = useAuth();
+  const { cartCount } = useCart();
   const { isDarkMode, toggleDarkMode } = useDarkMode();
   
   const navItems = (
